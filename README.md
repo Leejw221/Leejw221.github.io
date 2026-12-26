@@ -23,10 +23,10 @@ file:///home/jungwook/workspace/Leejw221.github.io/index.html
   - 준비되면 `index.html` 상단 링크 영역의 주석을 풀어 `CV (PDF)`(`assets/cv.pdf`), `Google Scholar`, `LinkedIn`을 활성화합니다.
 - [ ] **Current Research (자율성장시스템)**:
   - 외부 공개 가능한 선의 영문 설명인지 확인합니다.
-  - 개념도나 데모 GIF/MP4가 준비되면 `assets/research-placeholder.svg`를 교체합니다(`index.html` 안에 `<video>` 예시 주석 포함).
+  - 시스템 다이어그램(`assets/research-self-improving.png`) 적용 완료. 추후 데모 GIF/MP4로 바꾸려면 `index.html`의 `<video>` 예시 주석을 참고하세요.
 - [ ] **Publications (IJPEM 2026)**:
   - 참고: 입력하신 BibTeX는 `pages={1--15}`였으나 Crossref 조회 기준 권/호/쪽(`volume={27}`, `number={9}`, `pages={3587--3601}`, `doi={10.1007/s12541-026-01553-1}`)으로 반영해 두었습니다.
-  - 대표 그림/GIF가 있으면 `assets/paper-ijpem2026-placeholder.svg`를 교체합니다.
+  - 논문 전체 개요 그림(`assets/paper-oa3dvp.png`) 적용 완료.
   - 본인 기여도 한 줄이나 공개 `Code` / `Project Page` 링크를 넣으려면 주석을 해제해 채웁니다.
 - [ ] **Selected Projects (`#projects`)**:
   - 공개 가능한 구현 프로젝트 1~2개를 같은 카드 형식으로 채우거나, v1을 간결하게 가려면 `<section id="projects">...</section>` 블록을 지웁니다.
