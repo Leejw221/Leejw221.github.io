@@ -14,7 +14,7 @@ file:///home/jungwook/workspace/Leejw221.github.io/index.html
 
 현재 초안은 확인된 사실(GitHub 공개 정보, IJPEM 2026 Crossref 메타데이터 등)만 넣었고, 미확인·선택 항목은 자리표시자(placeholder) 또는 주석으로 남겨 두었습니다.
 
-- [ ] **프로필 사진**: `assets/profile.jpg`를 추가하고 `index.html`의 `assets/profile-placeholder.svg` 경로를 교체합니다.
+- [x] **프로필 사진**: `assets/profile.jpg` 적용 완료.
 - [ ] **영문 학과명 확인** (기간은 반영됨):
   - 석사: `M.S. in Mechanical & Robotics Engineering`, `Sep 2025 – Present`
   - 학사: `B.S. in Mechanical System Design Engineering`, `Mar 2016 – Aug 2025`

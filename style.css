@@ -136,6 +136,7 @@ code {
 
 .header-inner {
   pointer-events: auto;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -193,7 +194,7 @@ code {
 /* Hero / About Glass Panel */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 176px;
+  grid-template-columns: minmax(0, 1fr) 174px;
   gap: 28px;
   align-items: start;
   margin-top: 26px;
@@ -307,8 +308,8 @@ code {
 }
 
 .hero-photo {
-  width: 176px;
-  height: 176px;
+  width: 174px;
+  aspect-ratio: 3 / 4;
   border-radius: 20px;
   overflow: hidden;
   padding: 5px;
@@ -325,6 +326,8 @@ code {
   height: 100%;
   border-radius: 15px;
   object-fit: cover;
+  object-position: center top;
+  background: #ffffff;
   display: block;
 }
 
@@ -796,10 +799,10 @@ code {
 
   .header-inner {
     height: auto;
-    padding: 10px 14px;
+    padding: 10px 12px;
     border-radius: 20px;
     flex-wrap: wrap;
-    gap: 6px 12px;
+    gap: 4px 10px;
   }
 
   .brand {
@@ -807,13 +810,13 @@ code {
   }
 
   .site-nav {
-    gap: 2px;
+    gap: 0;
     flex-wrap: wrap;
   }
 
   .site-nav a {
-    font-size: 13px;
-    padding: 4px 9px;
+    font-size: 12.5px;
+    padding: 4px 7px;
   }
 
   .hero {
@@ -826,8 +829,9 @@ code {
 
   .hero-photo {
     order: -1;
-    width: 124px;
-    height: 124px;
+    width: 120px;
+    height: auto;
+    aspect-ratio: 3 / 4;
     border-radius: 16px;
   }
 

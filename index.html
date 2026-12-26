@@ -14,19 +14,21 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body id="top">
   <div class="ambient-bg" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand">Jungwook Lee</a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#background">Background</a>
-      </nav>
+    <div class="container">
+      <div class="header-inner">
+        <a href="#top" class="brand">Jungwook Lee</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#background">Background</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -36,7 +38,7 @@
       <div class="hero-content">
         <h1 class="hero-name">Jungwook Lee</h1>
         <p class="hero-affiliation">
-          M.S. Student, Mechanical &amp; Robotics Engineering &middot;
+          M.S. Student, Mechanical &amp; Robotics Engineering<br />
           MoAI Lab, Seoul National University of Science and Technology (SeoulTech)
         </p>
         <p class="hero-bio">
@@ -86,12 +88,11 @@
       </div>
 
       <div class="hero-photo">
-        <!-- Replace with assets/profile.jpg when ready -->
         <img
-          src="assets/profile-placeholder.svg"
-          alt="Jungwook Lee profile photo placeholder"
-          width="180"
-          height="180"
+          src="assets/profile.jpg"
+          alt="Jungwook Lee"
+          width="354"
+          height="472"
         />
       </div>
     </section>
@@ -305,9 +306,11 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Jungwook Lee</p>
-      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    <div class="container">
+      <div class="footer-inner">
+        <p>&copy; 2026 Jungwook Lee</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
     </div>
   </footer>
 
