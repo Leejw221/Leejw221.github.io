@@ -15,11 +15,11 @@ file:///home/jungwook/workspace/Leejw221.github.io/index.html
 현재 초안은 확인된 사실(GitHub 공개 정보, IJPEM 2026 Crossref 메타데이터 등)만 넣었고, 미확인·선택 항목은 자리표시자(placeholder) 또는 주석으로 남겨 두었습니다.
 
 - [ ] **프로필 사진**: `assets/profile.jpg`를 추가하고 `index.html`의 `assets/profile-placeholder.svg` 경로를 교체합니다.
-- [ ] **영문 학과명 및 입학/졸업 연도**:
-  - 석사: `M.S. in Mechanical & Robotics Engineering`, `[YYYY – Present]`
-  - 학사: `B.S. in Mechanical System Design Engineering`, `[YYYY – YYYY]`
+- [ ] **영문 학과명 확인** (기간은 반영됨):
+  - 석사: `M.S. in Mechanical & Robotics Engineering`, `Sep 2025 – Present`
+  - 학사: `B.S. in Mechanical System Design Engineering`, `Mar 2016 – Aug 2025`
 - [ ] **이메일 및 외부 링크**:
-  - 현재 이메일은 로컬 git 설정 값(`leeju0917@gmail.com`)을 넣어 두었습니다. 공개할 주소가 다르면 수정합니다.
+  - 현재 이메일은 매일 확인하시는 학교 이메일(`ljo5265@seoultech.ac.kr`)로 설정해 두었습니다. 졸업 후에도 유지할 주소로 바꾸려면 수정합니다.
   - 준비되면 `index.html` 상단 링크 영역의 주석을 풀어 `CV (PDF)`(`assets/cv.pdf`), `Google Scholar`, `LinkedIn`을 활성화합니다.
 - [ ] **Current Research (자율성장시스템)**:
   - 외부 공개 가능한 선의 영문 설명인지 확인합니다.
