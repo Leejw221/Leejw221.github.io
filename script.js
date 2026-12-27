@@ -34,16 +34,41 @@
     return copied;
   }
 
+  function copyText(text, onSuccess) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard
+        .writeText(text)
+        .then(onSuccess)
+        .catch(function () {
+          if (fallbackCopy(text)) {
+            onSuccess();
+          }
+        });
+    } else if (fallbackCopy(text)) {
+      onSuccess();
+    }
+  }
+
   function showCopiedState(button) {
-    var originalText = button.dataset.originalLabel || button.textContent.trim();
+    var labelEl = button.querySelector(".copy-label");
+    var targetEl = labelEl || button;
+    var originalText = button.dataset.originalLabel || targetEl.textContent.trim();
     button.dataset.originalLabel = originalText;
-    button.textContent = "Copied!";
+
+    if (labelEl && !button.classList.contains("is-copied")) {
+      button.style.minWidth = Math.ceil(button.getBoundingClientRect().width) + "px";
+    }
+
+    targetEl.textContent = "Copied!";
     button.classList.add("is-copied");
 
     window.clearTimeout(Number(button.dataset.resetTimer || 0));
     var timerId = window.setTimeout(function () {
-      button.textContent = originalText;
+      targetEl.textContent = originalText;
       button.classList.remove("is-copied");
+      if (labelEl) {
+        button.style.minWidth = "";
+      }
     }, 1800);
     button.dataset.resetTimer = String(timerId);
   }
@@ -54,21 +79,20 @@
       var codeEl = document.getElementById(targetId);
       if (!codeEl) return;
 
-      var text = codeEl.textContent;
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard
-          .writeText(text)
-          .then(function () {
-            showCopiedState(button);
-          })
-          .catch(function () {
-            if (fallbackCopy(text)) {
-              showCopiedState(button);
-            }
-          });
-      } else if (fallbackCopy(text)) {
+      copyText(codeEl.textContent, function () {
         showCopiedState(button);
-      }
+      });
+    });
+  });
+
+  document.querySelectorAll("[data-copy-text]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var text = button.getAttribute("data-copy-text");
+      if (!text) return;
+
+      copyText(text, function () {
+        showCopiedState(button);
+      });
     });
   });
 })();
