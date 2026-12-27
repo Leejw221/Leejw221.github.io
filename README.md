@@ -28,10 +28,10 @@ file:///home/jungwook/workspace/Leejw221.github.io/index.html
   - 참고: 입력하신 BibTeX는 `pages={1--15}`였으나 Crossref 조회 기준 권/호/쪽(`volume={27}`, `number={9}`, `pages={3587--3601}`, `doi={10.1007/s12541-026-01553-1}`)으로 반영해 두었습니다.
   - 논문 전체 개요 그림(`assets/paper-oa3dvp.png`) 적용 완료.
   - 본인 기여도 한 줄이나 공개 `Code` / `Project Page` 링크를 넣으려면 주석을 해제해 채웁니다.
-- [ ] **Selected Projects (`#projects`)**:
-  - 공개 가능한 구현 프로젝트 1~2개를 같은 카드 형식으로 채우거나, v1을 간결하게 가려면 `<section id="projects">...</section>` 블록을 지웁니다.
-- [ ] **Technical Skills**:
-  - 실제 다뤄본 라이브러리, 시뮬레이터, 로봇 하드웨어로 수정합니다(`placeholder-text` 스팬 제거).
+- [x] **Selected Projects (`#projects`)**:
+  - 안내용 자리표시자 섹션과 상단 `Projects` 링크를 HTML 주석으로 숨겨 두었습니다. 공개할 프로젝트 1~2개가 준비되면 주석을 풀어 채우세요.
+- [x] **Technical Skills → Research Areas**:
+  - 미완성 자리표시자 항목(`Software & ML`, `Robotics & Sim`)을 지우고 연구 분야(`Research Areas`)만 깔끔하게 남겨 두었습니다.
 
 ## 3. 추후 GitHub Pages 배포 절차
 
