@@ -674,6 +674,86 @@ code {
   font-size: inherit;
 }
 
+.pub-group-title {
+  margin: 0 0 12px 4px;
+}
+
+.media-card + .pub-group-title {
+  margin-top: 28px;
+}
+
+.poster-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.poster-card {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: var(--glass-card);
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.poster-card:hover {
+  box-shadow: var(--glass-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.poster-thumb {
+  display: block;
+  width: 100%;
+  padding: 4px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.26),
+    0 4px 10px -4px rgba(15, 23, 42, 0.12);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.poster-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  transition: transform 0.18s ease;
+}
+
+.poster-thumb:hover img {
+  transform: scale(1.02);
+}
+
+.badge-poster {
+  background: rgba(241, 245, 249, 0.9);
+  color: #334155;
+  border-color: rgba(148, 163, 184, 0.55);
+}
+
+.poster-title {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.poster-summary {
+  font-size: 14px;
+  line-height: 1.58;
+}
+
+.poster-actions {
+  margin-top: 12px;
+}
+
 /* Optional Projects Slot */
 .slot-card {
   padding: 22px 24px;
@@ -896,6 +976,16 @@ code {
     border-radius: 18px;
   }
 
+  .poster-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .poster-thumb {
+    width: 144px;
+  }
+
   .slot-card,
   .info-block {
     padding: 18px;
@@ -936,7 +1026,9 @@ code {
   }
 
   .link-btn:hover,
-  .media-card:hover {
+  .media-card:hover,
+  .poster-card:hover,
+  .poster-thumb:hover img {
     transform: none;
   }
 }
@@ -979,6 +1071,7 @@ code {
 
   .hero,
   .media-card,
+  .poster-card,
   .slot-card,
   .info-block,
   .bibtex-drawer,
