@@ -15,9 +15,9 @@ file:///home/jungwook/workspace/Leejw221.github.io/index.html
 현재 초안은 확인된 사실(GitHub 공개 정보, IJPEM 2026 Crossref 메타데이터 등)만 넣었고, 미확인·선택 항목은 자리표시자(placeholder) 또는 주석으로 남겨 두었습니다.
 
 - [x] **프로필 사진**: `assets/profile.jpg` 적용 완료.
-- [ ] **영문 학과명 확인** (기간은 반영됨):
-  - 석사: `M.S. in Mechanical & Robotics Engineering`, `Sep 2025 – Present`
-  - 학사: `B.S. in Mechanical System Design Engineering`, `Mar 2016 – Aug 2025`
+- [x] **영문 학과명 및 기간** (서울과기대 공식 웹 표기 기준 반영, 영문 증명서 표기와 대조해 필요 시 조정):
+  - 석사: `M.S. in Mechanical Design and Robot Engineering`, `Sep 2025 – Present`
+  - 학사: `B.S. in Mechanical System Design Engineering` (`Mechanical Design and Automation Program`), `Mar 2016 – Aug 2025`
 - [ ] **이메일 및 외부 링크**:
   - 현재 이메일은 매일 확인하시는 학교 이메일(`ljo5265@seoultech.ac.kr`)로 설정해 두었습니다. 졸업 후에도 유지할 주소로 바꾸려면 수정합니다.
   - 준비되면 `index.html` 상단 링크 영역의 주석을 풀어 `CV (PDF)`(`assets/cv.pdf`), `Google Scholar`, `LinkedIn`을 활성화합니다.
