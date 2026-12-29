@@ -750,8 +750,47 @@ code {
   line-height: 1.58;
 }
 
-.poster-actions {
-  margin-top: 12px;
+.video-grid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.video-item {
+  margin: 0;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.22),
+    0 4px 12px -4px rgba(15, 23, 42, 0.12);
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.video-caption {
+  margin-top: 6px;
+  font-size: 12.2px;
+  font-weight: 500;
+  color: var(--text-muted);
+  line-height: 1.4;
 }
 
 /* Optional Projects Slot */
@@ -986,6 +1025,11 @@ code {
     width: 144px;
   }
 
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
   .slot-card,
   .info-block {
     padding: 18px;
@@ -1040,7 +1084,8 @@ code {
   .back-to-top,
   .action-btn,
   .copy-btn,
-  .email-copy-btn .copy-icon {
+  .email-copy-btn .copy-icon,
+  .video-grid {
     display: none;
   }
 
